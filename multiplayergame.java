@@ -8,15 +8,20 @@
 public class multiplayergame extends Game
 {
     // instance variables - replace the example below with your own
-    private int x;
+    private int maxPlayers;
 
     /**
      * Constructor for objects of class multiplayergame
      */
-    public multiplayergame()
+    public multiplayergame(String title, Genre genre,Platform platform, AgeRating ageRating, int maxPlayers)
     {
         // initialise instance variables
-        x = 0;
+        super(title,genre,platform,ageRating);
+        this.maxPlayers = maxPlayers;
+        
+        
+        
+        
     }
 
     /**
@@ -25,9 +30,9 @@ public class multiplayergame extends Game
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int sampleMethod(int y)
+    public String getDetails()
     {
         // put your code here
-        return x + y;
+        return super.getDetails()+" Max players" + maxPlayers;
     }
 }
