@@ -9,3 +9,5 @@ You can add games, list them, filter by genre, rate them, see the top rated ones
 We have a Game class with three types (single player, multiplayer and online), plus GameLibrary and GameSession. Genre, Platform and AgeRating are enums.
 
 Our UML is in GameLibrary_UML.png.
+
+testing commit
