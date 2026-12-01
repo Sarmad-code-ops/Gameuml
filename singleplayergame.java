@@ -9,7 +9,7 @@ public class singleplayergame extends Game
 {
    private boolean hasCampaign;
    
-   public SinglePlayerGame(String title, Genre genre,Platform platform, AgeRating agerating, boolean hasCampaign) {
+   public singlePlayerGame(String title, Genre genre,Platform platform, AgeRating agerating, boolean hasCampaign) {
        super(title,genre,platform,ageRating);
        this.hasCampaign = hasCampaign;
    }
