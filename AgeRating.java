@@ -1,3 +1,3 @@
 public enum AgeRating{
-    everyone,teen,mature
+    EVERYONE, TEEN, MATURE
 }
