@@ -35,5 +35,18 @@ public class multiplayergame extends Game
         // put your code here
         return super.getDetails()+" Max players" + maxPlayers;
     }
-    
+    public void setMaxPlayers(int maxPlayers) {
+        this.maxPlayers = maxPlayers;
+    }
+    public String toString(){
+        return super.toString() + " max players" +maxPlayers;
+    }
+    public boolean equals(Object object){
+        if(!super.equals(object)){
+            return true;
+        }else{
+            return false;
+        }
+        
+    }
 }
