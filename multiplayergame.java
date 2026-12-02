@@ -35,4 +35,5 @@ public class multiplayergame extends Game
         // put your code here
         return super.getDetails()+" Max players" + maxPlayers;
     }
+    
 }

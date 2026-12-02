@@ -16,4 +16,16 @@ public class singleplayergame extends Game
     public String getDetails() {
         return super.getDetails() + " | Campaign: " + hasCampaign;
     }
+    public String toString() {
+        return super.toString() + "Campaign:" +hasCampaign;
+    }
+    public void setHasCampaign(boolean hasCampaign){
+            this.hasCampaign = hasCampaign;
+    }
+    public boolean equals(Object object) {
+        if (!super.equals(object)) {
+            return false;
+        }
+        return true;
+    }
 }
