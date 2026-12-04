@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+
 /**
  * Write a description of class GameSession here.
  *
@@ -7,31 +8,89 @@ import java.util.ArrayList;
  */
 public class GameSession
 {
-    // instance variables - replace the example below with your own
-    private int x;
     private Game game;
-    private ArrayList<Game> session;
-    
-    
+    private String startTime;
+    private int minutesPlayed;
 
-    /**
-     * Constructor for objects of class GameSession
-     */
-    public GameSession()
+    public GameSession(GameLibrary library, String gameName, String startTime, int minutesPlayed)
     {
-        // initialise instance variables
-        x = 0;
+        game = null;
+
+        for (Game g : library.listGames())
+        {
+            if (g.getTitle().equalsIgnoreCase(gameName))
+            {
+                game = g;
+                break;
+            }
+        }
+
+        this.startTime = startTime;
+        this.minutesPlayed = minutesPlayed;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
+    public String getGameTitle()
     {
-        // put your code here
-        return x + y;
+        if (game == null)
+        {
+         return "Game not found";
+        }
+
+        return game.getTitle();
+    }
+
+    public Game getGame()
+    {
+        return game;
+    }
+
+    public String getStartTime()
+    {
+        return startTime;
+    }
+
+    public int getMinutesPlayed()
+    {
+        return minutesPlayed;
+    }
+
+    public void setStartTime(String startTime)
+    {
+        this.startTime = startTime;
+    }
+
+    public void setMinutesPlayed(int minutesPlayed)
+    {
+        this.minutesPlayed = minutesPlayed;
+    }
+
+    public boolean isValid()
+    {
+        return game != null;
+    }
+
+    public String toString()
+    {
+        if (game == null)
+        {
+            return "Game not found!";
+        }
+
+        return game.getTitle() +
+        " - Started: " +
+        startTime +
+        " - Played: " +
+        minutesPlayed +
+        " mins";
+    }
+
+    public boolean equals(GameSession other)
+    {
+        if (game == null || other == null || other.game == null)
+        {
+            return false;
+        }
+
+        return game.equals(other.game);
     }
 }

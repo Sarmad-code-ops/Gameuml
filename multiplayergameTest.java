@@ -46,6 +46,6 @@ public class multiplayergameTest
     {
         multiplayergame multipla1 = new multiplayergame("Ratul", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, 90);
         GameLibrary gameLibr1 = new GameLibrary("OnlineGame");
-        GameSession gameSess1 = new GameSession();
+        GameSession gameSess1 = new GameSession(gameLibr1, "Ratul", "12:00", 60);
     }
 }
