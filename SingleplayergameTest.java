@@ -11,12 +11,12 @@ import org.junit.jupiter.api.Test;
  * @author  (your name)
  * @version (a version number or a date)
  */
-public class singleplayergameTest
+public class SingleplayergameTest
 {
     /**
      * Default constructor for test class singleplayergameTest
      */
-    public singleplayergameTest()
+    public SingleplayergameTest()
     {
     }
 
@@ -43,6 +43,6 @@ public class singleplayergameTest
     @Test
     public void Sarmad()
     {
-        singleplayergame singlepl1 = new singleplayergame("Sarmad", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, true);
+        Singleplayergame singlepl1 = new Singleplayergame("Sarmad", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, true);
     }
 }

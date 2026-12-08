@@ -1,4 +1,4 @@
-public class OnlineGame extends multiplayergame {
+public class OnlineGame extends Multiplayergame {
     private String serverRegion;
 
     public OnlineGame(String title, Genre genre, Platform platform, AgeRating ageRating, String serverRegion) {

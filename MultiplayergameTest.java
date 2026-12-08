@@ -11,12 +11,12 @@ import org.junit.jupiter.api.Test;
  * @author  (your name)
  * @version (a version number or a date)
  */
-public class multiplayergameTest
+public class MultiplayergameTest
 {
     /**
      * Default constructor for test class multiplayergameTest
      */
-    public multiplayergameTest()
+    public MultiplayergameTest()
     
     {
     }
@@ -44,7 +44,7 @@ public class multiplayergameTest
     @Test
     public void Ratul()
     {
-        multiplayergame multipla1 = new multiplayergame("Ratul", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, 90);
+        Multiplayergame multipla1 = new Multiplayergame("Ratul", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, 90);
         GameLibrary gameLibr1 = new GameLibrary("OnlineGame");
         GameSession gameSess1 = new GameSession(gameLibr1, "Ratul", "12:00", 60);
     }

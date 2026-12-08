@@ -5,7 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class multiplayergame extends Game
+public class Multiplayergame extends Game
 {
     // instance variables - replace the example below with your own
     private int maxPlayers;
@@ -13,7 +13,7 @@ public class multiplayergame extends Game
     /**
      * Constructor for objects of class multiplayergame
      */
-    public multiplayergame(String title, Genre genre,Platform platform, AgeRating ageRating, int maxPlayers)
+    public Multiplayergame(String title, Genre genre,Platform platform, AgeRating ageRating, int maxPlayers)
     {
         // initialise instance variables
         super(title,genre,platform,ageRating);
