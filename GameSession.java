@@ -93,4 +93,5 @@ public class GameSession
 
         return game.equals(other.game);
     }
+
 }
