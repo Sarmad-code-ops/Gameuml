@@ -1,4 +1,5 @@
 import java.util.Scanner;
+/** this is the main class it runs the program */
 
 public class Main {
     

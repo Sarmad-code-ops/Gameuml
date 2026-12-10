@@ -1,4 +1,10 @@
 import java.util.ArrayList;
+/**
+ * The collection of games and game sessions.
+ *
+ * @author Game Library team
+ * @version Programming I final project
+ */
 
 public class GameLibrary {
     private String name;

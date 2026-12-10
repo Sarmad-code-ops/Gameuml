@@ -1,4 +1,10 @@
 import java.util.ArrayList;
+/**
+ * Holds the sample games used to fill the library.
+ *
+ * @author Game Library team
+ * @version Programming I final project
+ */
 
 public class LibraryData {
     
