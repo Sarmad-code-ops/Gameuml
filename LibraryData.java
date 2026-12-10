@@ -1,24 +1,18 @@
 import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.HashMap;
 
-/**
- * Write a description of class LibraryData here.
- *
- * @author (your name)
- * @version (a version number or a date)
- */
-public class LibraryData
-{
-    public HashMap<String, Integer> gameNames = new HashMap<>();
+public class LibraryData {
     
-    
-    public void gameNames(){
-        gameNames.put("Fortnite", 1);
-        gameNames.put("Lego", 2);
-        gameNames.put("Roblox", 3);
-        gameNames.put("Darksouls", 4);
-        gameNames.put("CallOfDuty", 5);
+    public static ArrayList<Game> getSampleGames() {
+        ArrayList<Game> list = new ArrayList<Game>();
+        
+        
+        list.add(new Singleplayergame("Elden Ring", Genre.RPG, Platform.PC, AgeRating.MATURE, true));
+        list.add(new Singleplayergame("ROBLOX", Genre.ACTION, Platform.PC, AgeRating.MATURE, true));
+        list.add(new Multiplayergame("Mario Kart", Genre.ACTION, Platform.PC, AgeRating.EVERYONE, 4));
+        list.add(new OnlineGame("Fortnite", Genre.ACTION, Platform.PC, AgeRating.TEEN, "CANADA"));
+        list.add(new OnlineGame("Call of Duty", Genre.ACTION, Platform.PC, AgeRating.MATURE, "CANADA"));
+        
+        return list;
     }
-    
 }
+
